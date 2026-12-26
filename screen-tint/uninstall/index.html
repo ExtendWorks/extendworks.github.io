@@ -3,40 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Screen Tint was removed</title>
+<title>Screen Tint — We're sorry to see you go</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="../welcome/img/screen-tint-icon.png">
 <style>
-  :root {
-    --background: #ffffff; --foreground: #09090b; --card: #ffffff; --muted-foreground: #71717a;
-    --border: #e4e4e7; --primary: #b45309; --primary-hover: #92400e; --ring: #b45309;
-    --shadow: 0 1px 3px rgba(9, 9, 11, 0.08), 0 1px 2px rgba(9, 9, 11, 0.04);
-    --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    color-scheme: light;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --background: #09090b; --foreground: #fafafa; --card: #0f0f12; --muted-foreground: #a1a1aa; --border: #27272a; --ring: #fbbf24; --shadow: 0 1px 3px rgba(0, 0, 0, 0.5); color-scheme: dark; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--background); color: var(--foreground); font: 16px/1.55 var(--font); }
-  main { max-width: 560px; margin: 0 auto; padding: 48px 16px 64px; }
-  h1 { margin: 0 0 8px; font-size: clamp(24px, 6vw, 32px); line-height: 1.25; }
-  p { margin: 0 0 24px; color: var(--muted-foreground); }
-  .card { padding: 20px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); box-shadow: var(--shadow); }
-  .card h2 { margin: 0 0 4px; font-size: 17px; }
-  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; border-radius: 8px; background: var(--primary); color: #fff; font-weight: 500; text-decoration: none; }
-  .btn:hover { background: var(--primary-hover); }
-  .btn:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+/* Same look as the welcome page: warm gradient in light theme, night sky in dark. */
+:root{--ink:#2a1b12;--mut:#5e4636;--warm:#a63f00;--link:#8a3500;color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:17px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:linear-gradient(170deg,#FFDCAE,#FFC285 60%,#FFB46C) fixed;-webkit-font-smoothing:antialiased}
+main{max-width:720px;margin:0 auto;padding:36px 20px 44px}
+.brand{display:flex;align-items:center;justify-content:center;gap:12px;font-weight:600;font-size:18px}.brand svg{width:40px;height:40px;flex:none}
+h1{margin:14px 0 26px;text-align:center;font-size:clamp(30px,5vw,46px);line-height:1.12;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
+.card{background:#fff;border-radius:20px;padding:12px;box-shadow:0 12px 34px rgba(130,60,0,.22);min-width:0}
+.card iframe{display:block;width:100%;height:600px;border:0;border-radius:12px;background:#fff}
+.fallback{text-align:center;margin:26px 0 0;color:var(--mut)}
+.fallback a{color:var(--link);font-weight:600;text-underline-offset:3px;display:inline-block;padding:10px 4px}
+a:focus-visible{outline:3px solid var(--warm);outline-offset:3px;border-radius:6px}
+@media (max-width:680px){.card{padding:6px;border-radius:16px}.card iframe{height:780px}}
+@media (prefers-color-scheme:dark){
+:root{--ink:#eef2fa;--mut:#a9b6cf;--warm:#ffb648;--link:#ffc670}
+.brand svg{border-radius:11px;box-shadow:0 0 0 2.5px #fff}
+body{background:linear-gradient(170deg,#4A72DC,#3155B8 50%,#24429A) fixed}
+.card{background:#152349;box-shadow:0 14px 38px rgba(5,10,35,.4);border:1px solid #30457a}
+}
 </style>
 </head>
 <body>
 <main>
-  <h1>Screen Tint was removed</h1>
-  <p>Your pages show their original colors again. Thank you for trying it.</p>
-  <div class="card">
-    <h2>What went wrong?</h2>
-    <p>Two questions, under a minute. We read every answer and fix what breaks.</p>
-    <!-- TODO before publishing: put the short uninstall form (lesson 5.1) here. -->
-    <a class="btn" id="formLink" href="#">Tell us why</a>
-  </div>
+<div class="brand"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="4 4 120 120"><path d="M12.2 115.8A28 28 0 0 1 4 96V32A28 28 0 0 1 32 4H96A28 28 0 0 1 115.8 12.2L116.6 13L13 116.6Z" fill="#F0831A"/><path d="M115.8 12.2A28 28 0 0 1 124 32V96A28 28 0 0 1 96 124H32A28 28 0 0 1 12.2 115.8Z" fill="#2F4A8F"/><path d="M89.456 38.544A36 36 0 0 1 38.544 89.456Z" fill="#F0831A"/><path d="M89.456 38.544A36 36 0 0 0 38.544 89.456Z" fill="#FFFFFF"/></svg><span>Screen Tint</span></div>
+<h1>We're sorry to see you go</h1>
+<div class="card">
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdrbC3KwN-ZcBEbs5ujixfie0Q7BVcCAe164UInVQnaY92Isw/viewform?embedded=true&hl=en" title="Why have you deleted Screen Tint?">Loading form…</iframe>
+</div>
+<p class="fallback">Form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdrbC3KwN-ZcBEbs5ujixfie0Q7BVcCAe164UInVQnaY92Isw/viewform?hl=en" target="_blank" rel="noopener">Open it in a new tab</a></p>
 </main>
 </body>
 </html>
