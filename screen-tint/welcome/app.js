@@ -8,7 +8,7 @@
 (function () {
   "use strict";
 
-  var STORE_EXTENSION_ID = ""; // TODO: Chrome Web Store ID after publishing
+  var STORE_EXTENSION_ID = "knjakciphfmekmchnmoejfiohdccpfpb"; // Chrome Web Store item ID (2026-12-27)
   var POLL_INTERVAL_MS = 1500;
   var ID_PATTERN = /^[a-p]{32}$/;
   var TITLES = {
